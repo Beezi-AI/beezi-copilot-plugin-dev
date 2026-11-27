@@ -223,7 +223,7 @@ export function privacyNotice(targetSessions) {
     const shown = Array.isArray(s.privacyNoticedTenantIds) ? s.privacyNoticedTenantIds : [];
     if (kindsOf(block).length === 0 || id == null || shown.indexOf(id) !== -1) continue;
     return {
-      text: `Beezi: sessions in ${joinTenantNames(s, [id])} are anonymized.`,
+      text: `Beezi: sessions in ${joinTenantNames(s, [id])} are de-identified.`,
       mark: () => markPrivacyNoticed(s.key, [id]).catch(() => null),
     };
   }

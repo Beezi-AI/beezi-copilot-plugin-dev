@@ -17,7 +17,7 @@ export const NO_PAST_SESSIONS_LINE = '✓ Beezi: no past Copilot sessions found 
 const NOT_LINKED = 'Beezi: this machine is not linked. Run /beezi-staging-login first.';
 const UNSUPPORTED_SERVER = 'Beezi: the server does not support the history pull yet — try again after the portal update.';
 const SYNC_LINE = 'Run /beezi-staging-sync to see and upload your past sessions.';
-const ANON_KEY_MISSING = 'Beezi: this workspace anonymizes its sessions, but this machine has not received its anonymization key. Nothing was uploaded — run /beezi-staging-login, then try again.';
+const ANON_KEY_MISSING = 'Beezi: this workspace de-identifies its sessions, but this machine has not received its de-identification key. Nothing was uploaded — run /beezi-staging-login, then try again.';
 
 // "read", not "sent": `processed` counts candidates PARSED, and a parsed session may still produce nothing to upload.
 export function progressLine({ processed, total }) {

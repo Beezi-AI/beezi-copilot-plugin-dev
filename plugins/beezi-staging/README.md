@@ -68,7 +68,7 @@ workspace's own key, so the same repo, branch or machine always gets the same va
 keeps hidden every kind its workspace hid when the report was queued or hides when it is sent. If
 this machine has not yet received the workspace's key, a report that should hide something is not
 sent at all, and the host name header is left out. The paths of project instructions files are sent
-unchanged. The first session start in such a workspace says that its sessions are anonymized, once,
+unchanged. The first session start in such a workspace says that its sessions are de-identified, once,
 and `/beezi-settings account` shows the name this machine appears as there.
 
 **Past sessions are uploaded only after you say yes, unless the workspace's owner chose upload without
@@ -444,7 +444,7 @@ has its own credentials.
 ## Client identity
 
 Every request carries `X-Beezi-Agent: copilot`, `X-Beezi-Host`, `X-Beezi-Client`, the plugin version
-header and, for an account in several workspaces, `X-Beezi-Tenant`. An anonymized workspace receives
+header and, for an account in several workspaces, `X-Beezi-Tenant`. A workspace with de-identified data receives
 `X-Beezi-Host` as a hashed value once this machine has its key; the first request of a login, made
 before the workspace is known, carries the host name. The OAuth client registers as
 `Beezi Copilot plugin`. Copilot-specific routes are `/me/copilot/whoami`,

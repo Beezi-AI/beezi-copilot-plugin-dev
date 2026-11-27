@@ -1,5 +1,10 @@
 # Beezi plugin release notes
 
+## 0.4.5 (2026-11-26) — "De-identified data" wording
+
+### Improved
+- **Clearer privacy wording** — the first-session notice and the missing-key line in past-session uploads now say a workspace's sessions are de-identified, matching the portal's Settings → Privacy. Nothing about what is sent changes.
+
 ## 0.4.4 (2026-11-19) — A long upload shows it is still working
 
 ### Improved
@@ -52,13 +57,13 @@
 ### Improved
 - **Past-sessions summary as a checklist** — the summary now lists what is sent, what your workspace hides and what is never sent, each on its own short line. The question offers "Upload now" or "Not now", and the terminal setup asks it as an arrow-key menu.
 
-## 0.2.0 (2026-10-30) — Anonymized workspaces and past sessions on your say-so
+## 0.2.0 (2026-10-30) — De-identified data and past sessions on your say-so
 
 ### New
 - **Choose what each workspace hides** — a Beezi workspace can hide repos, branches, session names, your computer name and your GitHub account, each on its own. Hidden details arrive as made-up values, and hiding session names also leaves out the agent name and error messages.
 - **Past sessions after you say yes** — Beezi shows how many past sessions it found, from when and where, and what uploading them sends, then uploads them after you choose "Upload". You can be asked at sign-in, during setup, when a new session starts or from `/beezi-staging-sync`. Since 0.3.0 a workspace can also upload them without asking.
-- **Privacy notice** — the first session start in an anonymized workspace says that its sessions are anonymized, once per account and workspace.
-- **Appears as** — `/beezi-staging-settings account` shows the name this machine appears as in an anonymized workspace.
+- **Privacy notice** — the first session start in a workspace with de-identified data says that its sessions are de-identified, once per account and workspace.
+- **Appears as** — `/beezi-staging-settings account` shows the name this machine appears as in a workspace with de-identified data.
 
 ### Improved
 - **Rule changes upload nothing by themselves** — adding or changing a folder rule uploads no past sessions by itself. Beezi asks again about that folder's past sessions; a workspace whose owner chose upload without asking gets a notice and the upload instead.
